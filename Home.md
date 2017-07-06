@@ -103,16 +103,16 @@ Size: 4 bytes
 Description: Sub Image Pitch  
 _______________________________________________________________________________________________  
 Offset: 0x28  
-Type: u32 * 16  
-Size: 64 bytes  
+Type: u32 * 17  
+Size: 68 bytes  
 Description: Mipmap offsets: relative to the start of the mipmap data  
 _______________________________________________________________________________________________  
-Offset: 0x68  
+Offset: 0x6C  
 Type: NVNpackagedTextureLayout  
 Size: 8 bytes  
 Description: Layout  
 _______________________________________________________________________________________________  
-Offset: 0x70  
+Offset: 0x74  
 Type: NVNboolean  
 Size: 1 byte  
 Description: Sparse  
