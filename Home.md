@@ -1,4 +1,4 @@
-# Welcome to the TTX Extractor wiki!
+# Welcome to the XTX Extractor wiki!
 This wiki shows documentations of the Tegra X1 Texture (.xtx) file format.  
 This format was originally called NTX, but they changed it throughout the time.
   
