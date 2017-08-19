@@ -114,7 +114,7 @@ Description: Layout
 _______________________________________________________________________________________________  
 Offset: 0x74  
 Type: NVNboolean  
-Size: 1 byte (aligned to 4 bytes?)  
+Size: 1 byte (aligned to 8 bytes?)  
 Description: Sparse  
 _______________________________________________________________________________________________  
   
