@@ -15,15 +15,15 @@ Description: Size of header in bytes, always <tt>0x10</tt>
 _______________________________________________________________________________________________  
 Offset: 0x08  
 Size: 4  
-Description: Major version number, always <tt>0x01</tt>  
+Description: Major version number  
 _______________________________________________________________________________________________  
 Offset: 0x0C  
 Size: 4  
-Description: Minor version number, always <tt>0x01</tt>  
+Description: Minor version number  
 _______________________________________________________________________________________________  
   
 # Block Header
-The block header directly follows the file header:  
+The block headers are aligned by 4 bytes.  
 _______________________________________________________________________________________________  
 Offset: 0x00  
 Size: 4  
@@ -100,7 +100,7 @@ ________________________________________________________________________________
 Offset: 0x24  
 Type: u32  
 Size: 4 bytes  
-Description: Sub Image Pitch  
+Description: Slice Size  
 _______________________________________________________________________________________________  
 Offset: 0x28  
 Type: u32 * 17  
@@ -114,7 +114,7 @@ Description: Layout
 _______________________________________________________________________________________________  
 Offset: 0x74  
 Type: NVNboolean  
-Size: 1 byte  
+Size: 1 byte (aligned to 4 bytes?)  
 Description: Sparse  
 _______________________________________________________________________________________________  
   
@@ -122,7 +122,7 @@ ________________________________________________________________________________
 The (swizzled) image data directly follows the block header that has a block type <tt>0x03</tt>  
   
 # Image mipmaps
-The (swizzled) image mipmap data directly follows the (swizzled) image data  
+The (swizzled) image mipmap data directly follows the (swizzled) image data (just like in DDS files)  
   
 # Image Formats
 WIP, coming soon.
